@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AN ATELIER | MEP Design & Drafting Services</title>
+  <meta name="description" content="AN ATELIER delivers professional, accurate, and on-time MEP drafting solutions for HVAC, Plumbing, and BIM coordination." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Architectural Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-pill" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="AN ATELIER Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="32" height="32" rx="4" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.7" />
+            <path d="M8 26L18 9L28 26" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12.5 20.5H23.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <circle cx="18" cy="9" r="1.8" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">AN ATELIER</span>
+          <span class="brand-subtitle">MEP DESIGN | DRAFTING</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#project" class="nav-link">Project</a></li>
+        <li><a href="#service" class="nav-link">Service</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-contact-pill">Contact Us</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <button class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Close Menu">&times;</button>
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#project" class="mobile-link">Project</a>
+      <a href="#service" class="mobile-link">Service</a>
+      <a href="#contact" class="btn-contact-pill mobile-cta">Contact Us</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img src="assets/hero-mep.jpg" alt="Modern glass commercial building with 3D copper HVAC and plumbing MEP schematic overlay at golden hour" class="hero-bg" />
+        <div class="hero-scrim"></div>
+        <!-- Subtle CAD Blueprint Grid Overlay -->
+        <svg class="hero-cad-overlay" viewBox="0 0 800 500" fill="none" aria-hidden="true">
+          <g stroke="rgba(255,255,255,0.22)" stroke-width="0.75">
+            <line x1="520" y1="0" x2="520" y2="500" />
+            <line x1="640" y1="0" x2="640" y2="500" />
+            <line x1="740" y1="0" x2="740" y2="500" />
+            <line x1="420" y1="90" x2="800" y2="90" />
+            <line x1="460" y1="180" x2="800" y2="180" />
+            <path d="M520 90 H680 V180 H740" stroke-width="1.2" stroke="rgba(255,255,255,0.34)" />
+            <circle cx="520" cy="90" r="3" fill="rgba(255,255,255,0.45)" />
+            <circle cx="680" cy="180" r="3" fill="rgba(255,255,255,0.45)" />
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero-inner container">
+        <div class="hero-left-col">
+          <div class="eyebrow-wrap">
+            <p class="hero-eyebrow">DESIGN <span aria-hidden="true">&bull;</span> DRAFT <span aria-hidden="true">&bull;</span> BUILD BETTER</p>
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+          </div>
+
+          <div class="hero-glass-card">
+            <h1 class="hero-title">
+              <span>MEP Drafting</span>
+              <span>Services</span>
+            </h1>
+            <p class="hero-tagline">Professional. Accurate. On Time.</p>
+            <p class="hero-description">
+              Expert MEP drafting solutions for HVAC and Plumbing, delivered with precision and efficiency.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#contact" class="btn-primary">Request a Quote</a>
+              <a href="#service" class="btn-secondary">Explore Services</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom-Left Angled Partner Ribbon (matching reference mockup) -->
+      <div class="partner-ribbon">
+        <div class="partner-ribbon-content">
+          <span class="partner-ribbon-title">YOUR TRUSTED MEP DRAFTING PARTNER</span>
+          <span class="partner-ribbon-sub">Turning your ideas into detailed, buildable solutions.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warm Stone Band & Key Metrics -->
+    <section class="stone-metrics-band" aria-label="Engineering Standards and Metrics">
+      <div class="container metrics-grid">
+        <div class="metric-item">
+          <span class="metric-code">BIM / CAD</span>
+          <strong class="metric-value">LOD 100 – 400</strong>
+          <span class="metric-label">Schematic to Fabrication Precision</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-code">COMPLIANCE</span>
+          <strong class="metric-value">ASHRAE &amp; IPC</strong>
+          <span class="metric-label">Code-Aligned Mechanical &amp; Plumbing</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-code">TURNAROUND</span>
+          <strong class="metric-value">24 – 48 Hrs</strong>
+          <span class="metric-label">Rapid Redline &amp; Markup Revisions</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-code">COORDINATION</span>
+          <strong class="metric-value">Zero-Clash</strong>
+          <span class="metric-label">Multi-Trade Navisworks Verification</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section-pad" id="about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="blueprint-frame">
+            <img src="assets/about-studio.jpg" alt="AN ATELIER MEP engineering studio desk with blueprints and 3D building models" class="about-img" />
+            <div class="sheet-stamp">
+              <span class="stamp-kicker">DWG NO. AT-01</span>
+              <span class="stamp-title">PRECISION DRAFTING ATELIER</span>
+              <span class="stamp-meta">SCALE: AS NOTED &bull; REV 04</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow">ABOUT AN ATELIER</span>
+          <h2 class="section-title">Where Architectural Intent Meets Field-Ready Engineering</h2>
+          <p class="section-lead">
+            AN ATELIER is a specialized MEP design and drafting studio partnering with engineering consultancies, architects, and mechanical contractors to produce clear, coordinated, and constructible drawings.
+          </p>
+          <p class="body-copy">
+            From early schematic layouts and permit sets to fully coordinated 3D Revit models and spool-ready shop drawings, every sheet we issue is checked for spatial clearance, routing efficiency, and clean graphic hierarchy so field teams can build without guesswork.
+          </p>
+
+          <div class="standards-pills" aria-label="Core Software and Deliverables">
+            <span class="std-pill">AutoCAD MEP</span>
+            <span class="std-pill">Autodesk Revit</span>
+            <span class="std-pill">Navisworks Manage</span>
+            <span class="std-pill">SMACNA Standards</span>
+            <span class="std-pill">Shop &amp; Spool Drawings</span>
+            <span class="std-pill">As-Built Record Sets</span>
+          </div>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>Constructible Clarity</h3>
+                <p>Clean lineweights, legible callouts, and uncluttered annotations built for rapid plan review and jobsite installation.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>Seamless Team Extension</h3>
+                <p>We adopt your layer standards, title blocks, families, and naming conventions from day one.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-pad" id="service">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">CORE SERVICES</span>
+          <h2 class="section-title">Specialized MEP Drafting &amp; BIM Solutions</h2>
+          <p class="section-subtitle">
+            Dedicated technical drafting across mechanical, plumbing, and multi-trade coordination workflows.
+          </p>
+        </div>
+
+        <!-- Primary Featured Service Cards -->
+        <div class="service-cards-grid">
+          <article class="service-card reveal">
+            <div class="service-card-media">
+              <img src="assets/service-hvac.jpg" alt="3D BIM visualization of commercial copper and steel HVAC ductwork" />
+              <span class="sheet-badge">M-100 SERIES</span>
+            </div>
+            <div class="service-card-body">
+              <h3>HVAC Design &amp; Drafting</h3>
+              <p>
+                Complete mechanical ventilation, ductwork sizing layouts, diffuser zoning, equipment schedules, and SMACNA-compliant fabrication shop drawings.
+              </p>
+              <ul class="service-list">
+                <li>Single &amp; double-line CAD ductwork plans</li>
+                <li>AHU, RTU, VAV &amp; chilled water piping routing</li>
+                <li>Mechanical room sections &amp; riser diagrams</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card-media">
+              <img src="assets/service-plumbing.jpg" alt="Precision commercial plumbing copper manifolds and piping schematics" />
+              <span class="sheet-badge">P-200 SERIES</span>
+            </div>
+            <div class="service-card-body">
+              <h3>Plumbing &amp; Hydronic Piping</h3>
+              <p>
+                Accurate domestic water, sanitary waste, vent, storm drainage, and medical/specialty gas drafting with crisp isometric risers.
+              </p>
+              <ul class="service-list">
+                <li>Domestic cold, hot &amp; recirculation piping</li>
+                <li>Sanitary, grease waste &amp; roof drainage slopes</li>
+                <li>3D isometric risers &amp; fixture connection schedules</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive Discipline & Deliverable Explorer -->
+        <div class="deliverable-explorer reveal">
+          <div class="explorer-header">
+            <div>
+              <span class="explorer-kicker">TECHNICAL SCOPE MATRIX</span>
+              <h3>Inspect Deliverables by Discipline</h3>
+            </div>
+            <div class="explorer-tabs" role="tablist" aria-label="MEP Discipline Deliverables">
+              <button class="tab-btn active" role="tab" aria-selected="true" data-discipline="hvac">HVAC Drafting</button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-discipline="plumbing">Plumbing Drafting</button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-discipline="bim">BIM &amp; Clash Coordination</button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-discipline="asbuilt">Permit &amp; As-Builts</button>
+            </div>
+          </div>
+
+          <div class="explorer-panel" id="explorerPanel" role="tabpanel">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Portfolio -->
+    <section class="projects-section section-pad" id="project">
+      <div class="container">
+        <div class="projects-top reveal">
+          <div>
+            <span class="section-eyebrow">SELECTED WORK</span>
+            <h2 class="section-title">Built Precision Across Sectors</h2>
+          </div>
+          <div class="project-filters" role="group" aria-label="Filter projects by sector">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="commercial">Commercial</button>
+            <button class="filter-btn" data-filter="healthcare">Healthcare</button>
+            <button class="filter-btn" data-filter="hospitality">Hospitality</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card reveal" data-category="commercial">
+            <div class="project-thumb">
+              <img src="assets/hero-mep.jpg" alt="Meridian Corporate Atrium MEP drafting project" />
+              <span class="project-tag">Commercial &bull; LOD 350</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta-row">
+                <span>185,000 SQ.FT.</span>
+                <span>HVAC + PLUMBING</span>
+              </div>
+              <h3>Meridian Glass Atrium &amp; Offices</h3>
+              <p>Full Revit MEP coordination, exposed architectural ductwork detailing, and double-height mechanical riser plans.</p>
+              <button class="project-detail-btn" data-project="meridian">View Scope Sheet &rarr;</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="healthcare">
+            <div class="project-thumb">
+              <img src="assets/service-hvac.jpg" alt="St. Jude Outpatient Surgical Center HVAC modeling" />
+              <span class="project-tag">Healthcare &bull; LOD 400</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta-row">
+                <span>92,000 SQ.FT.</span>
+                <span>CRITICAL HVAC + MED GAS</span>
+              </div>
+              <h3>Solis Outpatient Surgical Pavilion</h3>
+              <p>High-density cleanroom air handling, pressure-differential duct zoning, and zero-clash ceiling plenum coordination.</p>
+              <button class="project-detail-btn" data-project="solis">View Scope Sheet &rarr;</button>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-category="hospitality">
+            <div class="project-thumb">
+              <img src="assets/service-plumbing.jpg" alt="Aurelia Boutique Hotel plumbing and hydronic risers" />
+              <span class="project-tag">Hospitality &bull; LOD 350</span>
+            </div>
+            <div class="project-info">
+              <div class="project-meta-row">
+                <span>14 Floors</span>
+                <span>PLUMBING + HYDRONICS</span>
+              </div>
+              <h3>The Aurelia Residences &amp; Spa</h3>
+              <p>Multi-story domestic hot water recirculation, thermal spa hydronic loops, and stacked wet-wall isometric risers.</p>
+              <button class="project-detail-btn" data-project="aurelia">View Scope Sheet &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workflow Process Section -->
+    <section class="process-section section-pad">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">OUR WORKFLOW</span>
+          <h2 class="section-title">From Rough Markups to Buildable Drawings</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <span class="step-index">01</span>
+            <h3>Brief &amp; Base Files</h3>
+            <p>Share architectural backgrounds, engineer redlines, equipment cuts, and your studio CAD/BIM templates.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-index">02</span>
+            <h3>Drafting &amp; Modeling</h3>
+            <p>Our senior drafters route ductwork, piping, and fixtures with strict adherence to clearance and slope rules.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-index">03</span>
+            <h3>QA/QC &amp; Clash Audit</h3>
+            <p>Every sheet undergoes multi-point checking for schedules, annotations, structural conflicts, and code accuracy.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="step-index">04</span>
+            <h3>On-Time Issue</h3>
+            <p>Receive clean native DWG/RVT files, plotted PDF permit sets, and rapid revision support through construction.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-eyebrow">START A PROJECT</span>
+          <h2 class="section-title">Partner With AN ATELIER</h2>
+          <p class="section-lead">
+            Need dependable HVAC or Plumbing drafting capacity for an upcoming submittal, permit deadline, or BIM coordination milestone?
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-detail">
+              <span class="detail-label">STUDIO EMAIL</span>
+              <a href="mailto:hello@anatelier-mep.com">hello@anatelier-mep.com</a>
+            </div>
+            <div class="contact-detail">
+              <span class="detail-label">DIRECT LINE</span>
+              <a href="tel:+15552849100">+1 (555) 284-9100</a>
+            </div>
+            <div class="contact-detail">
+              <span class="detail-label">TURNAROUND</span>
+              <span>Proposal &amp; schedule within 1 business day</span>
+            </div>
+          </div>
+
+          <div class="studio-guarantee">
+            <strong>Confidentiality &amp; NDA Ready</strong>
+            <p>All architectural drawings, Revit models, and proprietary standards remain strictly protected under mutual NDA.</p>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fullName">Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Elena Vance" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Work Email *</label>
+              <input type="email" id="email" name="email" placeholder="elena@firm.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="company">Firm / Organization</label>
+              <input type="text" id="company" name="company" placeholder="Vance Engineering Group" />
+            </div>
+            <div class="form-group">
+              <label for="discipline">Primary Discipline *</label>
+              <select id="discipline" name="discipline" required>
+                <option value="">Select scope...</option>
+                <option value="HVAC Drafting">HVAC Drafting &amp; Ductwork</option>
+                <option value="Plumbing Drafting">Plumbing &amp; Hydronic Piping</option>
+                <option value="Full MEP Package">Full HVAC + Plumbing Package</option>
+                <option value="BIM Coordination">Revit BIM &amp; Clash Detection</option>
+                <option value="As-Builts">Redlines / As-Built Drawings</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project Scope &amp; Target Deadline *</label>
+            <textarea id="message" name="message" rows="4" placeholder="Share building type, approximate square footage, LOD requirement, and target submittal date..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Send Project Inquiry</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">&times;</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">AN ATELIER</span>
+        <span class="footer-sub">MEP DESIGN | DRAFTING</span>
+        <p>Design &bull; Draft &bull; Build Better. Precision HVAC &amp; Plumbing drafting solutions built for modern engineering and construction teams.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div>
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#service">Service</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Disciplines</h4>
+          <ul>
+            <li><a href="#service">HVAC Ductwork</a></li>
+            <li><a href="#service">Plumbing &amp; Risers</a></li>
+            <li><a href="#service">BIM Coordination</a></li>
+            <li><a href="#contact">Request Quote</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <span>&copy; <span id="currentYear"></span> AN ATELIER MEP Design &amp; Drafting. All rights reserved.</span>
+      <span class="footer-mono">SHEET INDEX: A-001 // M-100 // P-200</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
